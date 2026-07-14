@@ -1,0 +1,221 @@
+/* ===========================
+   LARGE LAPTOPS
+=========================== */
+
+@media (max-width:1200px){
+
+.hero-content{
+
+    gap:60px;
+
+}
+
+.hero-title{
+
+    font-size:4rem;
+
+}
+
+.section-title{
+
+    font-size:2.7rem;
+
+}
+
+}
+
+/* ===========================
+   TABLETS
+=========================== */
+
+@media (max-width:992px){
+
+.hero-content{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+    gap:60px;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+
+.hero-right{
+
+    justify-content:center;
+
+}
+
+.hero-content{
+    flex-direction:column-reverse;
+    text-align:center;
+    gap:60px;
+}
+
+.hero-left{
+    align-items:center;
+}
+
+.hero-buttons{
+    justify-content:center;
+}
+
+.hero-right{
+    justify-content:center;
+}
+
+/* Navbar */
+
+.nav-links{
+    display:none;
+}
+
+/* About */
+
+.about-container{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.about-cards{
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+/* Featured Project */
+
+.project-card{
+    grid-template-columns:1fr;
+}
+
+/* Skills */
+
+.skills-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+/* Contact */
+
+.contact-container{
+    grid-template-columns:1fr;
+}
+
+.nav-links{
+
+    display:none;
+
+}
+
+.menu-btn{
+
+    display:block;
+
+}
+
+.mobile-menu{
+
+    display:flex;
+
+}
+
+.menu-overlay{
+
+    display:block;
+
+}
+
+
+
+}
+
+/* ===========================
+   SMALL TABLETS
+=========================== */
+
+@media (max-width:768px){
+
+.hero-title{
+    font-size:3.5rem;
+}
+
+.hero-role{
+    font-size:1.6rem;
+}
+
+.section-title{
+    font-size:2.3rem;
+}
+
+.about-image img{
+    width:260px;
+}
+
+.section-description{
+    width:100%;
+}
+
+}
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width:576px){
+
+.hero-title{
+    font-size:3rem;
+}
+
+.hero-role{
+    font-size:1.4rem;
+}
+
+.hero-buttons{
+    flex-direction:column;
+}
+
+.skills-grid{
+    grid-template-columns:1fr;
+}
+
+.about-cards{
+    flex-direction:column;
+}
+
+.project-links{
+    flex-direction:column;
+}
+
+.contact-form{
+    width:100%;
+}
+
+}
+
+/* ===========================
+   SMALL PHONES
+=========================== */
+
+@media (max-width:400px){
+
+.hero-title{
+    font-size:2.5rem;
+}
+
+.hero-role{
+    font-size:1.2rem;
+}
+
+.primary-btn,
+.secondary-btn{
+
+    width:100%;
+
+}
+
+}

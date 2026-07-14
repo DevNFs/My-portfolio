@@ -1,0 +1,337 @@
+.hero-section{
+    
+    position:relative;
+
+    min-height:100vh;
+
+    overflow:hidden;
+
+    background:
+
+        radial-gradient(circle at 20% 20%,
+        rgba(139,92,246,.18),
+        transparent 35%),
+
+        radial-gradient(circle at 85% 15%,
+        rgba(242,212,200,.10),
+        transparent 30%),
+
+        radial-gradient(circle at 70% 80%,
+        rgba(139,92,246,.10),
+        transparent 35%),
+
+        linear-gradient(
+
+        180deg,
+
+        var(--bg-primary),
+
+        var(--bg-secondary)
+
+        );
+
+}
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background-image:
+        radial-gradient(rgba(255,255,255,.03) 1px, transparent 1px);
+
+    background-size:28px 28px;
+
+    opacity:.25;
+
+    pointer-events:none;
+}
+
+.hero-content{
+
+    width:85%;
+
+    margin:auto;
+    padding-top:145px;
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+.hero-left{
+
+    width:55%;
+    opacity:0;
+    transform:translateY(40px);
+    animation:fadeUp .9s ease forwards;
+}
+
+.hero-right{
+
+    width:45%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items: center;
+
+    opacity:0;
+
+    transform:scale(.8);
+
+    animation:scaleIn 1s ease forwards;
+
+    animation-delay:1s;
+}
+
+.hero-greeting{
+
+    color:var(--secondary);
+
+    font-size:1.1rem;
+
+    margin-bottom:20px;
+
+}
+
+.hero-title{
+    font-size: 5rem;
+    font-weight: 800;
+    color: rgb(255, 255, 255);
+    opacity:0;
+    transform:translateY(40px);
+    animation:fadeUp .9s ease forwards;
+    animation-delay:.2s;
+    
+}
+
+.hero-role{
+
+    margin-top:15px;
+
+    color:var(--primary);
+
+    font-size:2rem;
+   
+    opacity:0;
+
+    transform:translateY(40px);
+
+    animation:fadeUp .9s ease forwards;
+
+    animation-delay:.4s;
+
+}
+
+.hero-description{
+
+    margin-top:25px;
+
+    color:var(--text-light);
+
+    line-height:1.9;
+
+    max-width:580px;
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    animation:fadeUp .9s ease forwards;
+
+    animation-delay:.6s;
+
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    margin-top:40px;
+
+    margin-bottom:35px;
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    animation:fadeUp .9s ease forwards;
+
+    animation-delay:.8s;
+
+}
+
+.primary-btn,
+.secondary-btn{
+
+    padding:16px 34px;
+
+    border-radius:999px;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s ease;
+
+    text-decoration: none;
+
+}
+
+.primary-btn{
+
+    background:var(--primary);
+
+    color:white;
+
+    border:none;
+
+    box-shadow:
+
+    0 10px 35px rgba(139,92,246,.35);
+
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+    0 15px 45px rgba(139,92,246,.55);
+
+}
+
+.secondary-btn{
+
+    background:transparent;
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+
+}
+
+.secondary-btn:hover{
+
+    background:rgba(255,255,255,.08);
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+
+
+.image-wrapper{
+
+    position: relative;
+
+    width: 380px;
+    height: 480px;
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255,255,255,0.04);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(12px);
+
+    box-shadow: var(--shadow);
+
+    z-index: 2;
+
+}
+
+.image-wrapper img{
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+.image-glow{
+
+    position: absolute;
+
+    width: 320px;
+    height: 320px;
+
+    background: var(--primary);
+
+    border-radius: 50%;
+
+    filter: blur(140px);
+
+    opacity: .35;
+
+    z-index: -1;
+
+}
+
+.image-wrapper{
+
+    animation: float 6s ease-in-out infinite;
+
+}
+
+.image-wrapper:hover{
+
+    transform: scale(1.02);
+
+    transition: .4s ease;
+
+}
+
+.image-wrapper::before{
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    border-radius: inherit;
+
+    padding: 1px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(139,92,246,.8),
+        rgba(242,212,200,.5)
+    );
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite: xor;
+
+    mask-composite: exclude;
+
+    pointer-events: none;
+
+}
+
+.favicon{
+    width: 200px;;
+}

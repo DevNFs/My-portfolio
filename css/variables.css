@@ -1,0 +1,31 @@
+:root{
+
+    /* Background */
+
+    --bg-primary:#0B0814;
+    --bg-secondary:#110D1F;
+
+    /* Accent */
+
+    --primary:#8B5CF6;
+
+    --secondary:#F2D4C8;
+
+    /* Text */
+
+    --text-main:#FFFFFF;
+    --text-light:#BDBAC8;
+
+    /* Card */
+
+    --card:#171322;
+
+    /* Border */
+
+    --border:rgba(255,255,255,.08);
+
+    /* Shadow */
+
+    --shadow:0 20px 60px rgba(0,0,0,.45);
+
+}
