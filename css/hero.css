@@ -332,6 +332,28 @@
 
 }
 
-.favicon{
-    width: 200px;;
+
+.photo-placeholder{
+
+    width:100%;
+    height:100%;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    font-size:2rem;
+
+    color:white;
+
+    background:rgba(255,255,255,.04);
+
+}
+.hero-image{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+        object-position: center 30%;
 }
